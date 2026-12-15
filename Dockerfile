@@ -1,6 +1,6 @@
 # Forgejo, pinned to an exact release and its multi-arch index digest. Bump
 # both together, deliberately, after CI passes.
-FROM codeberg.org/forgejo/forgejo:15.0.11@sha256:5d050e6d623e540923ff54b1c0c7acf41c3f9174a6c7ad515cc0c63d703fcd22
+FROM codeberg.org/forgejo/forgejo:15.0.12@sha256:9a95f97ccfdf374472c96d958f6e3788d54076e0349fdce7af56ba8541d066b2
 
 # Runtime additions on top of the upstream Forgejo image:
 #
